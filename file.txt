@@ -1,0 +1,10 @@
+in this we are going to use
+
+Appwrite for backend
+tinymce for rich text editor
+react hook form
+
+npm i react-redux react-router-dom appwrite h
+tml-react-parser react-hook-form @tinymce/tinymce-react @reduxjs/toolkit
+
+//generally env file loads only  one time

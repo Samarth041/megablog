@@ -1,0 +1,36 @@
+config is used for production grade approach 
+
+appwrite ke bare me how it can provide backend for frontend
+
+learned about how env variables are exported or creating differently in create react app and vite
+
+//we are writing code such that in futuure if i have to change from appwrite to any other service then we can easily shift it
+
+jab bhi apke distributed system ho to ek loading state baana lena acha hota hai
+
+about useNavigate
+
+//ham jab bhi koi application banate hai to usme kai saare buttons banate hai to ham ek kaam karte hai ham ek common button bana lete hai ar jab hame kahi button ki jarurat hoti hai to ham us button component ko use kar lete hai isse hamara code reusability badhta hai ar code clean hota hai
+
+/*
+regex operation
+.replace(/[^a-zA-Z\d\s]+/g, "-")
+.replace(/\s/g, "-");
+
+*/
+
+//about useForm from react-hook-form
+
+RTE
+
+REACT HOOK FORM
+
+
+//concept of useDispatch and useSelector in redux
+Component A (Login)
+   ↓ dispatch(login(userData))
+Redux Store (global state)
+   ↑ useSelector(...)
+Component B (Navbar, Profile, etc.)
+
+//Controller -used whenyou want to integrate third-party UI components (like React-Select, TinyMCE, Material-UI inputs, etc.) with react-hook-form.
